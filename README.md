@@ -1,127 +1,99 @@
-# Netcup 2025年最新优惠码大全 - 新人立减5欧 & VPS/RS服务器年付特惠 🚀
+# Netcup 中文实用手册与 2026 优惠码速查 · Netcup Unofficial Guide (CN / EN)
 
-本文汇集了 Netcup 2025年12月最新可用的优惠码。涵盖**新人首购福利**、**VPS系列**以及**RS高性能独服系列**。所有代码每日人工核验，确保真实有效。
+[![Website](https://img.shields.io/badge/Guide-netcupzw.com-00c8be?style=flat-square)](https://netcupzw.com/)
+[![Vouchers](https://img.shields.io/badge/Vouchers-Updated%202026-f97316?style=flat-square)](https://netcupzw.com/netcup-coupon/)
+[![Speedtest](https://img.shields.io/badge/Global%20Map-vpsmap.cc-2563eb?style=flat-square)](https://vpsmap.cc/)
 
----
+一份面向中文与全球开发者的 **Netcup（德国老牌高性价比云主机商）** 开源速查手册：涵盖 **免 19% 德国增值税注册清单、VPS vs Root Server (G12 / G12.5) 选购对比、优惠码兑换规则与报错排查、SCP 救援/快照常用操作、账单合约避坑与机房测速参考**。
 
-## 🎁 第一类：新人首购专享 (首单立减 €5 欧元)
-
-适用于新用户注册后首次下单，无门槛直接减免 5 欧元。
-
-| 优惠券代码 (点击复制) | 优惠详情 | 适用范围 | 状态 |
-| :--- | :--- | :--- | :---: |
-| `36nc17355236430` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-| `36nc17355236431` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-| `36nc17355236432` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-| `36nc17355236434` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-| `36nc17355236435` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-| `36nc17355236436` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-| `36nc17355236437` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-| `36nc17355236438` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-| `36nc17355236439` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-| `36nc17451444820` | **立减 €5** | 全场通用/首单 | ✅ 待领取 |
-
-> 💡 **提示**：每个新账号仅限使用一次，如果提示已被使用，请尝试列表中的下一个。
+> An open-source, community-maintained handbook for **Netcup** (German VPS, Root Server G12/G12.5, Webhosting & Domain provider) — covering tax-free registration for non-EU users, voucher mechanics, SCP snapshots/rescue commands, contract cancellation rules, and network benchmarks.
 
 ---
 
-## ☁️ 第二类：VPS 系列优惠码 (最高免2个月)
+## 1. 核心产品线对比 · Product Lineup
 
-性价比之选，适合建站、学习及轻量应用。
-*   **全系福利**：年付均可 **免费使用 1个月** (实付11个月费用)。
+| 产品系列 | CPU 类型 | 典型适用场景 | 合约周期 | 参考评测 |
+| :--- | :--- | :--- | :---: | :--- |
+| **VPS Pico / Nano（1 欧机 / 2 欧机）** | 共享 AMD EPYC | 轻量探针、反代、个人博客、学习测试 | 6 / 12 个月 | [Netcup 1 欧机实测评测](https://netcupzw.com/netcup-vps-review-1-euro-per-month/) |
+| **VPS G12 / G12.5（常规 VPS）** | 共享 AMD EPYC | 中小型建站、Docker 服务、自托管应用 | 12 / 24 个月 | [Netcup VPS 综合评测](https://netcupzw.com/netcup-vps-review/) |
+| **Root Server G12 / G12.5（RS 1000+）** | **独享 AMD EPYC 核心** | 高负载建站、编译构建、数据库、长期跑满业务 | 12 / 24 个月 | [RS 1000 G12 深度评测](https://netcupzw.com/netcup-g12-root-server-rs1000-review/) |
+| **Webhosting 2000 / 4000 / 8000** | 托管面板（Plesk） | 省心 WordPress / 外贸静态与企业站 | 12 个月 | [Netcup 优惠码（含终身 7 折）](https://netcupzw.com/netcup-coupon/) |
 
-| 型号 (Model) | 优惠码 (任选其一) | 优惠力度 |
-| :--- | :--- | :--- |
-| **VPS 1000** | `4095nc17656718450`<br>`4095nc17656718451`<br>`4095nc17656718452`<br>`4095nc17656718453` | 年付免1个月 |
-| **VPS 2000** | `4101nc17656719120`<br>`4101nc17656719121`<br>`4101nc17656719122`<br>`4101nc17656719123` | 年付免1个月 |
-| **VPS 3000** | `4102nc17656753700`<br>`4102nc17656753701`<br>`4102nc17656753702`<br>`4102nc17656753703` | 年付免1个月 |
-| **VPS 4000** | `4103nc17656754080`<br>`4103nc17656754081`<br>`4103nc17656754082`<br>`4103nc17656754083` | 年付免1个月 |
-| **VPS 6000** | `4104nc17656754450`<br>`4104nc17656754451`<br>`4104nc17656754452`<br>`4104nc17656754453` | 年付免1个月 |
-| **VPS 8000** | `4105nc17656754800`<br>`4105nc17656754801`<br>`4105nc17656754802`<br>`4105nc17656754803` | 年付免1个月 |
+- 对比欧洲两大高性价比商家：[Netcup vs Hetzner 全面对比](https://netcupzw.com/netcup-vs-hetzner/)
+- 2026 年价格调整对比：[Netcup 2026 年两次涨价新旧价格对比](https://netcupzw.com/netcup-two-price-increases-2026-old-vs-new-pricing/)
 
 ---
 
-## ⚡ 第三类：RS 系列独立服务器 (高性能年付优惠)
+## 2. 非欧盟 / 中国用户免 19% 增值税注册清单
 
-适合大型应用、独享资源需求。
-*   **VPS 1000**：年付 **免费送 2个月** (买12个月只需付10个月) 🔥
-*   **VPS 2000及以上**：年付 **免费送 1个月** (买12个月只需付11个月)
+Netcup 官网默认标价含 **19% 德国增值税（MwSt）**，非欧盟居民可通过免税审核清零税费：
 
-| 型号 (Model) | 优惠码 (任选其一) | 优惠力度 |
-| :--- | :--- | :--- |
-| **RS 1000** | `5159nc17641203850`<br>`5159nc17641203851`<br>`5159nc17641203852`<br>`5159nc17641203853` |  **年付免2个月** <br> (超值推荐) |
-| **RS 2000** | `5160nc17656756240`<br>`5160nc17656756241`<br>`5160nc17656756242`<br>`5160nc17656756243` | **年付免1个月** |
-| **RS 4000** | `5161nc17656756580`<br>`5161nc17656756581`<br>`5161nc17656756582`<br>`5161nc17656756583` | **年付免1个月** |
-| **RS 8000** | `5162nc17656756900`<br>`5162nc17656756901`<br>`5162nc17656756902`<br>`5162nc17656756903` | **年付免1个月** |
+- [ ] **真实资料**：使用真实拼音姓名、真实中国住址与常用邮箱（切勿使用随机假地址）。
+- [ ] **干净网络环境**：注册和提交身份审核尽量使用本地原生 IP，降低二次人工审核概率。
+- [ ] **付款方式**：支持 PayPal 或国际信用卡（Visa / Mastercard），首次预付验证金额会抵扣首期账单。
+- [ ] **完整图文步骤**：详见 [Netcup 免税账号注册保姆级教程（2026）](https://netcupzw.com/2024-how-to-register-netcup-tax-free-account-beginners-guide/)
 
 ---
 
-## 📝 如何使用优惠码？
-1. 将准备下单的服务器加入购物车。
+## 3. 优惠码（Voucher）机制与常见报错速查
 
-![图片说明](netcup-add-vps-to-cart-step1-2048x1165.webp)
-2. 点击 [结算页面](https://www.netcup.com/en/checkout/cart)，准备输入优惠码。
-![图片说明](netcup-proceed-to-checkout-2048x1156.webp)
-3. 在结账页面（Checkout）找到 **"Redeem Coupon"** 或 **"Voucher"** 输入框。
-![图片说明](netcup-enter-coupon-code.webp)
-4. 粘贴代码并点击确认，价格将自动更新。
-![图片说明](netcup-coupon-discount-confirmation.webp)
+Netcup 优惠码均为**一次性使用**（先到先得），常见类型包括：新用户 **€5 通用代金券**、**VPS G12.5 免费 1 个月**、**Root Server 免费 1–2 个月**、**Webhosting 终身 30% 循环折扣**。
+
+👉 持续更新的实时可用券汇总：**[Netcup 优惠码最新整理（netcupzw.com/netcup-coupon）](https://netcupzw.com/netcup-coupon/)**
+
+| 常见报错 / 现象 | 原因与解决办法 |
+| :--- | :--- |
+| `Gutschein wurde bereits eingelöst` | 该一次性码已被其他用户兑换，直接换下一枚新码即可。 |
+| 兑换后购物车出现 **2 台服务器** | 机型专属码会自动往购物车添加一台折后机，手动删掉原价那台即可。 |
+| 提示 **15 秒限制** / 已有优惠券 | 官方限制每 15 秒只能兑换 1 次，且每个购物车仅允许使用 1 张券。 |
+| 购物车价格高于卡片标价 | ① 默认含 19% 增值税（免税通过后清零）；② 免月码对应 12 个月期价而非 24 个月期价；③ 手动指定机房会收附加费，选 `No preference, Europe` 可免除。 |
+
+---
+
+## 4. 机房节点与三网测速参考
+
+- 在线 Looking Glass 与测试 IP：[Netcup Looking Glass 三节点实测](https://netcupzw.com/netcup-looking-glass/)
+- 多地区测速页面：[Netcup 服务器速度测试](https://netcupzw.com/netcup-speedtest/)
+- 对比全球 30 家公有云与 VPS 机房分布及浏览器端延迟测试：**[全球云服务器与 VPS 机房地图（vpsmap.cc）](https://vpsmap.cc/)**
 
 ---
 
-## ❓ 常见问题解答 (FAQ) - 关于 Netcup 注册与优惠
+## 5. 合约、账单与避坑铁律（必看）
 
-这里整理了用户在使用 Netcup 优惠码及注册过程中最常遇到的问题。
-
-### 💰 优惠码使用相关
-
-**Q1: 新人 5 欧元优惠码和免月费优惠码可以叠加使用吗？**
-
-通常情况下，Netcup 的购物车一次只能输入一个优惠码。
-*   如果您购买的是**月付**产品，建议使用 **5欧元新人码**。
-*   如果您购买的是**年付**产品（如 VPS 1000 年付），使用 **免2个月/免1个月** 的优惠码通常更划算。
-*   *建议：在结账页面尝试输入不同代码，看哪个最终减免金额更多。*
-
-**Q2: 为什么输入优惠码后提示 "Voucher not found" 或无效？**
-
-请检查以下几点：
-1.  **新人码限制**：5欧元优惠码仅限新注册且从未下过单的账号使用。如果您之前买过产品，该码将失效。
-2.  **产品对应**：RS 系列的优惠码不能用于 VPS 系列，反之亦然。请确保您选购的型号与优惠码匹配。
-3.  **空格问题**：复制时请注意不要带入前后的空格。
-
-### 🔐 注册与身份验证 (重要)
-
-**Q3: 注册 Netcup 需要身份证验证吗？(KYC 验证)**
-
-非必须。对于非欧盟地区（如中国）的用户，Netcup 风控较严。
-*   在之前，注册 Netcup 需要护照照片（或身份证带英文翻译）+ 英文账单地址证明（如水电单或信用卡账单）。2025年初取消了必须身份验证的步骤，可以使用支付方式进行验证。可参考 📖 推荐阅读
-👉 [2025 如何注册 Netcup 免税账号保姆级教程](https://netcupzw.com/2024-how-to-register-netcup-tax-free-account-beginners-guide/)
-
-**Q4: 中国用户可以申请免税 (VAT Exemption) 吗？**
-
-可以！这是 Netcup 的一大优势。
-*   默认价格含 19% 德国增值税。
-*   作为中国用户，在通过身份验证后，系统通常会自动去除这 19% 的税费，相当于在优惠码的基础上**再打 84 折**！
-*   *注意：最终价格以结账页面为准。*
-
-### 💳 支付与售后
-
-**Q5: 支持支付宝 (Alipay) 或微信支付吗？**
-
-目前 Netcup **不支持** 支付宝或微信。
-您需要使用 **PayPal**（建议首选，风控概率低）或 **Visa/Mastercard 信用卡** 进行支付。
-
-**Q6: 购买后不满意可以退款吗？**
-
-Netcup 提供 **31天满意度保证 (31 Days Satisfaction Guarantee)**。
-如果您在购买后 31 天内不满意，可以申请全额退款。这让您可以放心试用 VPS 或 RS 独服的性能。
-
-**Q7: RS 系列和 VPS 系列有什么区别？我该选哪个？**
-
-*   **VPS 系列**：共享 CPU 核心，性价比极高，适合搭建博客、VPN、轻量级应用。
-*   **RS 系列 (Root Server)**：提供**独享 CPU 核心**和专用资源，性能极其强悍，适合跑大流量业务、游戏服务器或高负载项目。
+1. **自动续约陷阱**：大多数 VPS/RS 默认签 6/12/24 个月合约，到期前需提前 31 天在 CCP 后台点击 `Cancel Contract`，否则自动续约。
+2. **欧盟 14 天无理由退款**：新购 14 天内可申请全额退款，步骤见 [Netcup 退款与取消合约教程](https://netcupzw.com/how-to-request-refund-and-cancel-order/)。
+3. **账单切勿逾期**：逾期可能触发德国催收流程（Inkasso），详见 [Netcup 账单规则详解](https://netcupzw.com/netcup-billing-explained/) 与 [Netcup 避坑指南](https://netcupzw.com/netcup-pitfall-avoidance-guide-responsible-usage/)。
+4. **二手 Push 过户**：支持官方账号间转移，参考 [Netcup VPS 转移与 Push 教程](https://netcupzw.com/how-to-transfer-netcup-vps/)。
 
 ---
-*如有其他问题，欢迎提交 Issue 反馈。祝您使用愉快！*
 
-*最后更新时间：2025年12月14日*
+## 6. SCP 后台高频运维速查
+
+- **重装系统 / DD 装机**：[Netcup 重装系统完整教程](https://netcupzw.com/netcup-reinstall-system/)
+- **免费快照（Snapshots）**：[Netcup SCP 快照备份与恢复教程](https://netcupzw.com/netcup-scp-snapshots-guide/)
+- **新购无法登录排查**：[G12 救援模式排查记录](https://netcupzw.com/netcup-g12-server-login-issue-rescue-mode/)
+- **免费网络层防火墙（G12+）**：[Netcup vServer 免费防火墙说明](https://netcupzw.com/netcup-vserver-free-firewall/)
+- **域名托管 Cloudflare**：[Netcup 域名接入 Cloudflare DNS 教程](https://netcupzw.com/netcup-domain-cloudflare-dns/)
+
+---
+
+## 7. 全年常规促销日历
+
+- **每月最后一个星期二（Last Tuesday）**：常规特惠日，常有翻倍硬盘/免安装费特价机型。
+- **复活节（Easter，3–4 月）**：隐藏彩蛋活动，常出现超低价域名与特价 RS/VPS。
+- **黑色星期五（Black Friday，11 月底）**：全年力度最大，参考 [Netcup 黑五抢购攻略](https://netcupzw.com/2025-netcup-black-friday-guide/)。
+- **圣诞倒计时日历（Advent Calendar，12 月 1–24 日）**：每日解锁不同特价产品。
+
+---
+
+## 8. 相关开源与社区资源
+
+- **Netcup 中文网**：[https://netcupzw.com](https://netcupzw.com/) — 持续更新的 Netcup 评测、教程、涨价跟踪与优惠码汇总
+- **全球云服务器机房地图**：[https://vpsmap.cc](https://vpsmap.cc/) — 免费无广的 2D/3D 全球云与 VPS 机房分布及浏览器延迟测试工具
+- **LOCN 中文交流论坛**：[https://locn.net](https://locn.net/) — VPS 与服务器、AI 工具与海外数字生活讨论社区
+
+---
+
+## License
+
+MIT License — 欢迎提交 Issue 或 Pull Request 补充最新的 Netcup 实测数据与避坑经验。
