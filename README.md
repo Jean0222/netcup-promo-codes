@@ -74,6 +74,10 @@ Netcup 优惠码均为**一次性使用**（先到先得），常见类型包括
 - **新购无法登录排查**：[G12 救援模式排查记录](https://netcupzw.com/netcup-g12-server-login-issue-rescue-mode/)
 - **免费网络层防火墙（G12+）**：[Netcup vServer 免费防火墙说明](https://netcupzw.com/netcup-vserver-free-firewall/)
 - **域名托管 Cloudflare**：[Netcup 域名接入 Cloudflare DNS 教程](https://netcupzw.com/netcup-domain-cloudflare-dns/)
+- **一键新机只读体检脚本（CPU / 内存 / 64MB 磁盘 IO / BBR / 延迟）**：
+  ```bash
+  bash <(curl -sL https://raw.githubusercontent.com/Jean0222/netcup-promo-codes/main/scripts/netcup-init-check.sh)
+  ```
 
 ---
 
